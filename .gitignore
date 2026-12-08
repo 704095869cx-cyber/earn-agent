@@ -1,0 +1,11 @@
+.cred/
+*.key
+*keypair*
+.env
+.env.*
+.token
+.searchkey
+.tavily_count
+venv/
+node_modules/
+__pycache__/
